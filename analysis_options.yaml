@@ -1,0 +1,28 @@
+analyzer:
+  exclude:
+    - "**/*.g.dart"
+    - "**/*.freezed.dart"
+    - "**/*.config.dart"
+  errors:
+    missing_required_param: error
+    missing_return: error
+    unused_import: ignore
+    unused_element: ignore
+    unused_local_variable: ignore
+    override_on_non_overriding_member: ignore
+    unnecessary_null_comparison: ignore
+    use_build_context_synchronously: ignore
+    avoid_print: ignore
+    must_be_immutable: ignore
+    prefer_const_constructors: ignore
+    prefer_const_literals_to_create_immutables: ignore
+    prefer_single_quotes: ignore
+    constant_identifier_names: ignore
+    non_constant_identifier_names: ignore
+    
+linter:
+  rules:
+    - camel_case_types
+    - camel_case_extensions
+    - library_names
+    - file_names
